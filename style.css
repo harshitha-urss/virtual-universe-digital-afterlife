@@ -1,4 +1,3 @@
-
 /* ==========================================
    MODERN AI PROJECT DESIGN SYSTEM
    ========================================== */
@@ -328,5 +327,74 @@ footer p {
     .btn,
     .source-btn {
         padding: 12px 22px;
+    }
+}
+
+
+/* ======================================
+   VIRTUAL UNIVERSE - WORKING PROCESS
+   ====================================== */
+
+.working-process {
+    background: #080D19;
+}
+
+.process-description {
+    max-width: 750px;
+    margin: 0 auto 35px;
+    color: #A5B4CC;
+}
+
+.process-grid {
+    width: 100%;
+    max-width: 1000px;
+    margin: 35px auto 0;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.process-step {
+    padding: 28px 24px;
+    background: #111D31;
+
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 14px;
+
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+.process-step:hover {
+    background: #172840;
+    border-color: #22D3EE;
+    transform: translateY(-4px);
+}
+
+.step-number {
+    display: block;
+    color: #22D3EE;
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.process-step h3 {
+    color: #F8FAFC;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.process-step p {
+    color: #A5B4CC;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+@media (max-width: 650px) {
+    .process-grid {
+        grid-template-columns: 1fr;
     }
 }
