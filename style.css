@@ -1079,3 +1079,62 @@ a {
         font-size: 12px;
     }
 }
+
+
+/* VIRTUAL UNIVERSE FOOTER */
+
+.site-footer {
+    width: 100%;
+    padding: 48px 20px;
+    background: #060A13;
+    border-top: 1px solid rgba(148, 163, 184, 0.16);
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.footer-brand {
+    color: #F8FAFC;
+    font-size: 21px;
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+.footer-brand span {
+    color: #22D3EE;
+}
+
+.footer-author {
+    color: #F8FAFC;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.footer-project {
+    color: #A5B4CC;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.footer-role {
+    color: #A5B4CC;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.back-to-top {
+    display: inline-block;
+    color: #22D3EE;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.back-to-top:hover {
+    color: #F8FAFC;
+    text-decoration: none;
+}
